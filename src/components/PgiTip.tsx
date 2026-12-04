@@ -68,8 +68,8 @@ export function PgiTip({ label = "What is PGI?" }: { label?: string }) {
           </p>
           <p>Your client ticks one box in their application. Our insurance partner handles the rest; you don't give insurance advice.</p>
           <p>
-            Where permitted, your brokerage earns a flat referral fee for each qualified referral, paid through {PRODUCT_NAME},
-            whether or not a policy is bound.
+            Where permitted, your brokerage earns a flat referral fee for each qualified referral, paid directly by PGicover under
+            its referral program, whether or not a policy is bound.
           </p>
           <button
             ref={close}
