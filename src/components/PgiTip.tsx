@@ -1,5 +1,4 @@
 import { useEffect, useId, useRef, useState } from "react";
-import { PRODUCT_NAME } from "../config";
 
 /**
  * "What is PGI?" - a small explainer that opens under its button. Keyboard friendly: Enter or Space opens it and moves
